@@ -1,2 +1,4 @@
-# Trabajo_Practico
-Trabajo practico portafolio
+# Portafolio_Brindemos
+
+Trabajo practico correspondiente al
+Portafolio de Brindemos Vajilla
